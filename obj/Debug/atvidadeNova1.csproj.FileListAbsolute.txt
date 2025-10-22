@@ -1,0 +1,11 @@
+C:\Users\ALUNO\Desktop\matheus 3°8 varela\WindowsForms38-main\professor novo do varela\atvidadeNova1\atvidadeNova1\bin\Debug\atvidadeNova1.exe.config
+C:\Users\ALUNO\Desktop\matheus 3°8 varela\WindowsForms38-main\professor novo do varela\atvidadeNova1\atvidadeNova1\bin\Debug\atvidadeNova1.exe
+C:\Users\ALUNO\Desktop\matheus 3°8 varela\WindowsForms38-main\professor novo do varela\atvidadeNova1\atvidadeNova1\bin\Debug\atvidadeNova1.pdb
+C:\Users\ALUNO\Desktop\matheus 3°8 varela\WindowsForms38-main\professor novo do varela\atvidadeNova1\atvidadeNova1\obj\Debug\atvidadeNova1.csproj.AssemblyReference.cache
+C:\Users\ALUNO\Desktop\matheus 3°8 varela\WindowsForms38-main\professor novo do varela\atvidadeNova1\atvidadeNova1\obj\Debug\atvidadeNova1.csproj.SuggestedBindingRedirects.cache
+C:\Users\ALUNO\Desktop\matheus 3°8 varela\WindowsForms38-main\professor novo do varela\atvidadeNova1\atvidadeNova1\obj\Debug\atvidadeNova1.Form1.resources
+C:\Users\ALUNO\Desktop\matheus 3°8 varela\WindowsForms38-main\professor novo do varela\atvidadeNova1\atvidadeNova1\obj\Debug\atvidadeNova1.Properties.Resources.resources
+C:\Users\ALUNO\Desktop\matheus 3°8 varela\WindowsForms38-main\professor novo do varela\atvidadeNova1\atvidadeNova1\obj\Debug\atvidadeNova1.csproj.GenerateResource.cache
+C:\Users\ALUNO\Desktop\matheus 3°8 varela\WindowsForms38-main\professor novo do varela\atvidadeNova1\atvidadeNova1\obj\Debug\atvidadeNova1.csproj.CoreCompileInputs.cache
+C:\Users\ALUNO\Desktop\matheus 3°8 varela\WindowsForms38-main\professor novo do varela\atvidadeNova1\atvidadeNova1\obj\Debug\atvidadeNova1.exe
+C:\Users\ALUNO\Desktop\matheus 3°8 varela\WindowsForms38-main\professor novo do varela\atvidadeNova1\atvidadeNova1\obj\Debug\atvidadeNova1.pdb
